@@ -1,0 +1,4 @@
+bin/
+cmd/ids/ids_bpf*.go
+cmd/ids/ids_bpf*.o
+bpf/vmlinux.h
