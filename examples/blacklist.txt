@@ -1,0 +1,5 @@
+# Exact IPv4 address.
+10.0.0.66
+
+# CIDR range, backed by the BPF LPM trie.
+192.168.1.0/24
